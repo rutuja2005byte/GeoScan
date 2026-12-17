@@ -4,6 +4,8 @@
 
 GeoScan is a deep learning project that classifies satellite images into 10 land-use and land-cover categories using a Convolutional Neural Network (CNN) trained on the EuroSAT dataset.
 
+![GeoScan Preview](img.png)
+
 ### Tech Stack
 - Python
 - PyTorch & TorchVision
